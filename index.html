@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <!--Tyoewritter.js Library-->
+        <script 
+        src="https://unpkg.com/typewriter-effect@2.21.0/dist/core.js"></script>
+        <!-- Particles.js Library -->
+         <script
+         src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+         <!-- Vannila Tilt.js Library -->
+          <script
+          src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+          <!-- Existing Javascript File -->
+           <script src="script.js" defer></script>
         <meta charset="UTF-8">
         <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
@@ -10,8 +21,17 @@
     </head>
     <body>
         <header id="home">
+            <!-- Particles Background -->
+             <div id="particles.js"></div>
+             <!-- Header Content -->
+              <div class="header-content">
             <h1>RGUKT Campus Canteen</h1>
+            <!-- Typewriter Animation -->
+             <h2 id="typewriterText">
+                Welcome to RGUKT Canteen!
+             </h2>
             <p>Fresh Food | Easy Order</p>
+            </div>
         </header>
         <nav>
             <a href="#home">Home</a>
@@ -27,7 +47,7 @@
             <section>
                 <h2>Welcome to Our Canteen</h2>
                 <p>Order your Favourite food online</p>
-                <button onclick="welcomemessage()">WelcomeMessage</button>
+                <button on click="welcomemessage()">WelcomeMessage</button>
                 <p id="welcomeOutput"></p>
 </section>
 
