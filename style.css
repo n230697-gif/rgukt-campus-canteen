@@ -187,3 +187,111 @@ footer {
         padding: 15px;
     }
 }
+/* 1. PARTICLES.JS BACKGROUND */
+header {
+    position: relative;
+    overflow: hidden;
+    min-height: 210px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#particles-js {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+#particles-js canvas {
+    display: block;
+}
+
+
+/* 2. HEADER CONTENT */
+
+.header-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    text-align: center;
+    pointer-events: none;
+}
+
+.header-content h1 {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+.header-content p {
+    color: white;
+    margin-top: 10px;
+}
+
+
+/* 3. TYPEWRITER.JS ANIMATION */
+
+#typewriterText {
+    color: #b8ffe0;
+    font-size: 22px;
+    font-weight: bold;
+    min-height: 35px;
+    margin: 12px 0;
+    letter-spacing: 1px;
+}
+
+
+/* 4. VANILLA TILT.JS FOOD CARD EFFECT */
+
+.food-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+    transition: box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.food-card .emoji,
+.food-card h3,
+.food-card p,
+.food-card button {
+    transform: translateZ(18px);
+}
+
+
+/* 5. RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        min-height: 190px;
+        padding: 25px 10px;
+    }
+
+    .header-content h1 {
+        font-size: 24px;
+    }
+
+    #typewriterText {
+        font-size: 17px;
+    }
+
+}
+
+
+/* 6. REDUCE ANIMATION FOR ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .food-card {
+        transition: none;
+    }
+
+}
